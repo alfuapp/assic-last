@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ASSIC website
 Next.js App Router website based on the supplied As-Salam Islamic Center SwiftUI project and screenshots.
 
@@ -13,3 +14,7 @@ Next.js App Router website based on the supplied As-Salam Islamic Center SwiftUI
 - Friday schedules, events and audio links can be added, edited and removed in Admin. These records persist in browser localStorage only; they are not shared between visitors/devices. This is a local editor, not an authenticated CMS.
 - No speaker names, recordings or upcoming events were seeded because the supplied app contains no such records. Audio uses HTTPS URLs provided by the editor.
 - Timetables for years other than 2026 require a new dataset.
+=======
+# assic-last
+Assic last project
+>>>>>>> 4d8e49240f9a4b2db19b41c14f9f23065a039c92
