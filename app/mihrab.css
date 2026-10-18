@@ -84,3 +84,18 @@ footer a{font-size:14px}.footer-label{font-size:12px;color:#f1ce6e}.footer-botto
 .hero-notice .notice-pause-input:focus-visible~.announcement-inner .notice-pause-label{outline-color:#fff}
 @media(max-width:1050px){.hero-notice .announcement-inner{padding:24px;gap:18px}.hero-notice .notice-slide h2{font-size:21px}}
 @media(max-width:700px){.hero-notice{max-width:440px;padding:0}.hero-notice .announcement-inner{min-height:280px;padding:24px;display:flex;gap:18px}.hero-notice .announcement-badge{grid-column:auto}.hero-notice .announcement-controls{max-width:none}.hero-notice .notice-slide h2{font-size:20px}}
+
+.prayer-card{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 100% 0,#328364 0,transparent 47%),linear-gradient(135deg,#103c31,#185e46);border:1px solid #bda34f;box-shadow:0 14px 34px #103c3129}
+.prayer-card .card-heading{color:#fff}
+.prayer-card .heading-icon{color:var(--gold)}
+.prayer-card .card-heading p{color:#d7e8dc}
+.prayer-card .arrow{color:var(--gold)}
+.prayer-card .prayer-grid{background:#ffffff20;border-color:#ffffff45}
+.prayer-card .prayer-tile{background:#f6f8f0;color:#173f32;border-color:#dfe8db}
+.prayer-card .prayer-tile strong{color:#123c31}
+.prayer-card .prayer-tile small{color:#52675b}
+.prayer-card .prayer-tile.next{background:linear-gradient(145deg,#e9bd43,#f3d778);color:#173f32}
+.prayer-card .prayer-tile.next strong,.prayer-card .prayer-tile.next small{color:#173f32}
+.prayer-card .source-line{color:#e1eee4}
+.prayer-card .source-line button{color:#f4d575;font-weight:700}
+@media(max-width:700px){.prayer-card{padding:25px 17px;border-radius:9px}.prayer-card .card-heading h1{font-size:26px}.prayer-card .prayer-tile{padding:14px 2px}}
